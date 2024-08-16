@@ -1,12 +1,20 @@
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
+
+
 # Table of Contents
-1. [Tables in Markdown](#tables-in-markdown) 
-2. [Creating a mail link in Markdown](#creating-a-mail-link-in-markdown)
+1. Tables in Markdown
+2. Creating a mail link in Markdown
 
 # Tables in Markdown
 
-| Name | Roll_No | Class | Stream |
---- | --- | --- | --- |
-| Natasha Barros | 3 | XI | Vocational | 
+| NAME | ROLL_NO. | STREAM |
+--- | --- | --- |
+| Natasha Barros | 24 | Arts |
 
 ## Creating a mail link in Markdown
 [Click here to contact the page owner](mailto:xefoco8698@bsidesmn.com)
