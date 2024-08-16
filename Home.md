@@ -16,5 +16,6 @@
 --- | --- | --- |
 | Natasha Barros | 24 | Arts |
 
+![an image of a waterfall](15.JPG)
 ## Creating a mail link in Markdown
 [Click here to get more information on the topic](mailto:www.google.com)
