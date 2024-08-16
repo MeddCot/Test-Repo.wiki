@@ -17,4 +17,4 @@
 | Natasha Barros | 24 | Arts |
 
 ## Creating a mail link in Markdown
-[Click here to contact the page owner](mailto:xefoco8698@bsidesmn.com)
+[Click here to get more information on the topic](mailto:www.google.com)
